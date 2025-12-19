@@ -1,0 +1,10 @@
+0 Chloe
+1 Hermes
+2 Louis Vuitton
+3 Chanel
+4 Prada
+5 Dior
+6 Givenchy
+7 Balenciaga
+8 Fendi
+9 Bottega Veneta

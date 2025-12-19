@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "72141603541",
+    "firebase_url": "https://papas-luxurybagbrands-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "papas-luxurybagbrands",
+    "storage_bucket": "papas-luxurybagbrands.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72141603541:android:6955a94aa44ab31559185c",
+        "android_client_info": {
+          "package_name": "com.example.papas_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaKEZ-pDpQynhYWA8ntlNmAbfnB55RloI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
